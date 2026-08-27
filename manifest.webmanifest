@@ -1,0 +1,23 @@
+{
+  "name": "Study & Work",
+  "short_name": "Study",
+  "description": "手机优先、本地优先的个人工作、学习、健康与资讯工作台。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F8FF",
+  "theme_color": "#4F7CFF",
+  "categories": ["productivity", "education", "lifestyle"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "新增待办", "short_name": "待办", "url": "./?action=todo"},
+    {"name": "记录健康", "short_name": "健康", "url": "./?page=health"}
+  ]
+}
